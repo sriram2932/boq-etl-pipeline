@@ -1,0 +1,52 @@
+"PROJECT: BLOCK 123, SAMPLE BOQ"
+PREPARED BY: QS TEAM
+
+Item No,Description,Trade,Unit,Qty,Rate (SGD),Amount
+001,  Cement plaster 15mm thick  ,Finishes,m2,765.4,$17.08,"13,073.03"
+
+002,  High tensile reinforcement bar 16mm  ,Reinforcement,kg,"12,333.83",$1.33,"16,403.99"
+003,  Lightweight block wall 150mm thick  ,Masonry,m2,"1,205.04",67.17,"80,942.54"
+004,  Grade 30 concrete in columns  ,Concrete,m3,80.76,176.91,"14,287.25"
+005,  Grade 40 concrete in beams  ,Concrete,m3,18.79,172.68,"3,244.66"
+006,  High tensile reinforcement bar 10mm  ,Reinforcement,kg,"2,868.53",$1.68,"4,819.13"
+007,  High tensile reinforcement bar 25mm  ,Reinforcement,kg,"4,562.13",1.42,"6,478.22"
+008,  Emulsion paint to internal walls  ,Finishes,m2,"4,891.71",8.72,"42,655.71"
+009,  Grade 25 concrete in foundations  ,Concrete,m3,133.91,$167.80,"22,470.10"
+010,  Ceramic floor tiles 600x600  ,Finishes,m2,"2,127.08",57.03,"121,307.37"
+
+011,  Excavation in ordinary soil  ,Earthworks,m3,"1,744.55",$25.35,"44,224.34"
+012,  Bored pile 900mm diameter  ,Piling,m,265.04,$376.71,"99,843.22"
+013,  Bored pile 600mm diameter  ,Piling,m,129.42,$317.22,"41,054.61"
+
+014,  Formwork to sides of beams  ,Formwork,m2,185.78,$48.03,"8,923.01"
+015,  Temporary site office  ,Preliminaries,lot,1,"$9,063.89","9,063.89"
+
+016,  Structural steel beam section  ,Structural Steel,t,20.58,"2,854.89","58,753.64"
+017,  Clay brick wall 100mm thick  ,Masonry,m2,"1,703.72",$81.76,"139,296.15"
+018,  Structural steel column section  ,Structural Steel,t,18.04,"$4,125.67","74,427.09"
+019,  Backfilling with approved material  ,Earthworks,m3,661.81,$33.12,"21,919.15"
+020,  Site hoarding 2.4m high  ,Preliminaries,m,376.9,116.89,"44,055.84"
+021,  Formwork to soffits of slabs  ,Formwork,m2,955.91,$63.84,"61,025.29"
+
+022,  Bored pile 900mm diameter  ,Piling,m,284.51,$335.86,"95,555.53"
+023,  High tensile reinforcement bar 10mm  ,Reinforcement,kg,"8,137.75",$1.24,"10,090.81"
+024,  Formwork to soffits of slabs  ,Formwork,m2,"1,426.86",$58.83,"83,942.17"
+
+025,  Temporary site office  ,Preliminaries,lot,1,"13,753.47","13,753.47"
+026,  Temporary site office  ,Preliminaries,lot,1,"$10,700.54","10,700.54"
+027,  Bored pile 900mm diameter  ,Piling,m,207.22,$263.61,"54,625.26"
+028,  Grade 30 concrete in columns  ,Concrete,m3,97.72,161.72,"15,803.28"
+029,  Bored pile 900mm diameter  ,Piling,m,52.79,269.43,"14,223.21"
+030,  Bored pile 900mm diameter  ,Piling,m,235.11,$280.69,"65,993.03"
+031,  Lightweight block wall 150mm thick  ,Masonry,m2,570.47,59.73,"34,074.17"
+032,  Grade 30 concrete in columns  ,Concrete,m3,175.57,158.22,"27,778.69"
+033,  Formwork to soffits of slabs  ,Formwork,m2,942.44,$56.29,"53,049.95"
+034,  Grade 30 concrete in columns  ,Concrete,m3,177.84,187.77,"33,393.02"
+035,  Bored pile 600mm diameter  ,Piling,m,348.31,218.98,"76,272.92"
+036,  High tensile reinforcement bar 16mm  ,Reinforcement,kg,"6,521.80",1.45,"9,456.61"
+037,  Emulsion paint to internal walls  ,Finishes,m2,"7,131.45",11.75,"83,794.54"
+038,  Structural steel beam section  ,Structural Steel,t,7.73,"$3,046.70","23,550.99"
+
+039,  High tensile reinforcement bar 16mm  ,Reinforcement,kg,"3,863.37",$1.36,"5,254.18"
+040,  Bored pile 600mm diameter  ,Piling,m,204.29,262.48,"53,622.04"
+041,High tensile reinforcement bar 10mm,Reinforcement,kg,-25,1.68,-42.00
